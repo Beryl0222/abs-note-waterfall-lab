@@ -38,6 +38,8 @@ class InputBundleTest(unittest.TestCase):
         self.assertLess(positions['T1a']['registered'], windows['P1']['record'])
         self.assertGreater(positions['T1b']['registered'], windows['P1']['record'])
         self.assertGreater(reports['E7']['known'], payouts['P02']['at'])
+        self.assertLess(payouts['P03']['at'], reports['E7']['known'])
+        self.assertLess(reports['E7']['known'], payouts['P04']['at'])
 
 
 if __name__ == "__main__":
