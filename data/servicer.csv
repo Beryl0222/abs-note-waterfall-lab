@@ -1,0 +1,8 @@
+entry,period,loan,known,state,loan_balance,principal,interest,recovery,revises
+E1,P1,LA,2026-04-19T09:00:00Z,current,625,45,25,0,
+E2,P1,LB,2026-04-19T09:00:00Z,late,90,5,4,0,
+E3,P1,LC,2026-04-19T09:00:00Z,current,400,38,16,0,
+E4,P2,LA,2026-05-18T09:00:00Z,current,595,30,29,0,
+E5,P2,LB,2026-05-18T09:00:00Z,current,89,1,4,0,
+E6,P2,LC,2026-05-18T09:00:00Z,current,377,23,21,0,
+E7,P1,LB,2026-04-25T12:01:00Z,late,145,15,4,0,E2

@@ -1,0 +1,10 @@
+id,entry,at,kind,amount
+B1,E1,2026-04-20T12:50:00Z,principal,45
+B2,E1,2026-04-20T13:10:00Z,interest,25
+B3,E2,2026-04-20T13:02:00Z,interest,4
+B4,E3,2026-04-20T14:50:00Z,principal,38
+B5,E3,2026-04-20T17:20:00Z,interest,16
+B6,E7,2026-04-27T14:00:00Z,principal,15
+B7,E4,2026-05-20T14:00:00Z,principal,30
+B8,E4,2026-05-20T14:00:00Z,interest,29
+B9,E6,2026-05-20T14:00:00Z,principal,23

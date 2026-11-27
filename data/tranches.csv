@@ -1,0 +1,4 @@
+series,deal,rank,opening,coupon,notes
+A1,POOL,1,900,0.015,90
+B1,POOL,2,300,0.025,30
+RES,POOL,3,0,0,10

@@ -1,0 +1,3 @@
+period,cutoff,record,trigger_limit,reserve_target,fixed_fee
+P1,2026-04-20T17:00:00Z,2026-04-21T17:00:00Z,0.10,25,3.00
+P2,2026-05-20T17:00:00Z,2026-05-21T17:00:00Z,0.10,25,3.00
